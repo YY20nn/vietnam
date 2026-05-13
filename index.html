@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>越夏越愛！越南暑期旅遊盛典 | 專屬您的度假規劃</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .vietnam-gradient {
+            background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+        }
+        .hero-overlay {
+            background: rgba(0, 0, 0, 0.4);
+        }
+        .form-input {
+            transition: all 0.3s ease;
+        }
+        .form-input:focus {
+            border-color: #059669;
+            box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.2);
+        }
+        /* 自定義驗證樣式 */
+        .error-message {
+            display: none;
+            color: #ef4444;
+            font-size: 0.875rem;
+            margin-top: 0.25rem;
+        }
+        input:invalid:not(:placeholder-shown) ~ .error-message {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-slate-800">
+
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-emerald-600 tracking-wider">越夏旅遊 Agency</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#packages" class="hover:text-emerald-600 transition">超值行程</a>
+                    <a href="#highlights" class="hover:text-emerald-600 transition">旅遊亮點</a>
+                    <a href="#survey" class="bg-emerald-600 text-white px-4 py-2 rounded-full hover:bg-emerald-700 transition">問卷調查</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80&w=2000" 
+             alt="Ha Long Bay" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 hero-overlay"></div>
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 drop-shadow-lg">
+                遇見中越情懷，探索北越山水
+            </h1>
+            <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+                2024 夏季限定：越南全境深度遊，早鳥報名最高現折 $5,000 元！
+            </p>
+            <a href="#packages" class="bg-yellow-400 text-slate-900 px-8 py-3 rounded-full font-bold text-lg hover:bg-yellow-300 transition-all shadow-xl">
+                立即探索
+            </a>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-20">
+        <section id="packages" class="mb-20">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">精選暑期熱門行程</h2>
+                <div class="w-20 h-1.5 bg-emerald-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Package 1 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-2xl transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1555685812-4b943f1cb0eb?auto=format&fit=crop&q=80&w=800" alt="Hoi An" class="h-56 w-full object-cover">
+                    <div class="p-6">
+                        <span class="text-emerald-600 font-semibold text-sm">中越風情</span>
+                        <h3 class="text-xl font-bold mt-2">會安古鎮與巴拿山經典 5 日</h3>
+                        <p class="text-slate-600 mt-3 text-sm leading-relaxed">入住網美飯店，體驗黃金佛手橋，漫步燈籠古道。</p>
+                        <div class="mt-6 flex justify-between items-center">
+                            <span class="text-2xl font-bold text-emerald-700">$24,900 起</span>
+                            <button class="px-4 py-2 border border-emerald-600 text-emerald-600 rounded-lg hover:bg-emerald-50 transition">詳情</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 2 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-2xl transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80&w=800" alt="Ha Long Bay" class="h-56 w-full object-cover">
+                    <div class="p-6">
+                        <span class="text-emerald-600 font-semibold text-sm">北越奇觀</span>
+                        <h3 class="text-xl font-bold mt-2">下龍灣奢華郵輪與陸龍灣 6 日</h3>
+                        <p class="text-slate-600 mt-3 text-sm leading-relaxed">世界七大自然奇景，頂級五星郵輪過夜，絕美山水巡禮。</p>
+                        <div class="mt-6 flex justify-between items-center">
+                            <span class="text-2xl font-bold text-emerald-700">$28,500 起</span>
+                            <button class="px-4 py-2 border border-emerald-600 text-emerald-600 rounded-lg hover:bg-emerald-50 transition">詳情</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-2xl transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&q=80&w=800" alt="Ho Chi Minh City" class="h-56 w-full object-cover">
+                    <div class="p-6">
+                        <span class="text-emerald-600 font-semibold text-sm">南越城市</span>
+                        <h3 class="text-xl font-bold mt-2">胡志明市法式殖民風情 4 日</h3>
+                        <p class="text-slate-600 mt-3 text-sm leading-relaxed">精美法式建築、特色咖啡街，深入湄公河體驗水上生活。</p>
+                        <div class="mt-6 flex justify-between items-center">
+                            <span class="text-2xl font-bold text-emerald-700">$19,800 起</span>
+                            <button class="px-4 py-2 border border-emerald-600 text-emerald-600 rounded-lg hover:bg-emerald-50 transition">詳情</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="survey" class="bg-emerald-50 rounded-3xl p-8 md:p-12 shadow-inner border border-emerald-100">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl font-bold text-slate-900">越南旅遊意見調查</h2>
+                    <p class="text-slate-500 mt-2">您的回饋是我們進步的動力，填寫問卷可獲得夏季折扣碼！</p>
+                </div>
+
+                <form id="travelForm" class="space-y-8 bg-white p-6 md:p-10 rounded-2xl shadow-xl">
+                    <!-- 個人資料區塊 -->
+                    <div>
+                        <h3 class="text-lg font-bold text-emerald-800 border-b-2 border-emerald-100 pb-2 mb-6 flex items-center">
+                            <span class="w-8 h-8 bg-emerald-600 text-white rounded-full flex items-center justify-center mr-3 text-sm">01</span>
+                            個人聯絡資料
+                        </h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="block text-sm font-medium text-slate-700">真實姓名 <span class="text-red-500">*</span></label>
+                                <input type="text" name="name" required placeholder="例如：王小明" 
+                                    class="form-input w-full p-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                            </div>
+                            <div class="space-y-2">
+                                <label class="block text-sm font-medium text-slate-700">連絡電話 <span class="text-red-500">*</span></label>
+                                <input type="tel" name="phone" required pattern="^09\d{8}$" placeholder="格式：0912345678"
+                                    class="form-input w-full p-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none">
+                                <p class="error-message">請輸入正確的台灣手機格式 (09開頭 10位數字)</p>
+                            </div>
+                            <div class="md:col-span-2 space-y-2">
+                                <label class="block text-sm font-medium text-slate-700">電子郵件 <span class="text-red-500">*</span></label>
+                                <input type="email" name="email" required placeholder="example@email.com"
+                                    class="form-input w-full p-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none">
+                                <p class="error-message">請輸入有效的電子郵件地址</p>
+                            </div>
+                            <div class="md:col-span-2 space-y-2">
+                                <label class="block text-sm font-medium text-slate-700">通訊地址 <span class="text-red-500">*</span></label>
+                                <input type="text" name="address" required placeholder="請輸入您的收件地址"
+                                    class="form-input w-full p-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 行程相關區塊 -->
+                    <div>
+                        <h3 class="text-lg font-bold text-emerald-800 border-b-2 border-emerald-100 pb-2 mb-6 flex items-center">
+                            <span class="w-8 h-8 bg-emerald-600 text-white rounded-full flex items-center justify-center mr-3 text-sm">02</span>
+                            行程回饋資料
+                        </h3>
+                        <div class="space-y-6">
+                            <div class="space-y-2">
+                                <label class="block text-sm font-medium text-slate-700">1. 您參加的是哪個行程？</label>
+                                <select name="package" required class="form-input w-full p-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none">
+                                    <option value="" disabled selected>請選擇行程</option>
+                                    <option value="central">中越風情：會安與巴拿山 5 日</option>
+                                    <option value="north">北越奇觀：下龍灣郵輪 6 日</option>
+                                    <option value="south">南越風情：胡志明市漫遊 4 日</option>
+                                    <option value="other">其他 / 客製化行程</option>
+                                </select>
+                            </div>
+
+                            <div class="space-y-2">
+                                <label class="block text-sm font-medium text-slate-700">2. 預計/參加日期</label>
+                                <input type="date" name="travelDate" required
+                                    class="form-input w-full p-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none">
+                            </div>
+
+                            <div class="space-y-2">
+                                <label class="block text-sm font-medium text-slate-700">3. 參加行程的原因 (可複選)</label>
+                                <div class="grid grid-cols-2 gap-3 mt-2">
+                                    <label class="flex items-center space-x-2 bg-slate-50 p-3 rounded-lg border border-slate-200 cursor-pointer hover:bg-emerald-50 transition">
+                                        <input type="checkbox" name="reason" value="price" class="w-4 h-4 text-emerald-600">
+                                        <span class="text-sm">價格超值</span>
+                                    </label>
+                                    <label class="flex items-center space-x-2 bg-slate-50 p-3 rounded-lg border border-slate-200 cursor-pointer hover:bg-emerald-50 transition">
+                                        <input type="checkbox" name="reason" value="scenery" class="w-4 h-4 text-emerald-600">
+                                        <span class="text-sm">風景優美</span>
+                                    </label>
+                                    <label class="flex items-center space-x-2 bg-slate-50 p-3 rounded-lg border border-slate-200 cursor-pointer hover:bg-emerald-50 transition">
+                                        <input type="checkbox" name="reason" value="food" class="w-4 h-4 text-emerald-600">
+                                        <span class="text-sm">美食饗宴</span>
+                                    </label>
+                                    <label class="flex items-center space-x-2 bg-slate-50 p-3 rounded-lg border border-slate-200 cursor-pointer hover:bg-emerald-50 transition">
+                                        <input type="checkbox" name="reason" value="service" class="w-4 h-4 text-emerald-600">
+                                        <span class="text-sm">優質服務</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2">
+                                <label class="block text-sm font-medium text-slate-700">4. 其他建議或特別需求</label>
+                                <textarea name="suggestions" rows="4" placeholder="請告訴我們您寶貴的意見..."
+                                    class="form-input w-full p-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none"></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 提交按鈕 -->
+                    <button type="submit" 
+                        class="w-full bg-emerald-600 text-white py-4 rounded-xl font-bold text-lg hover:bg-emerald-700 shadow-lg shadow-emerald-200 transition-all active:scale-95">
+                        提交問卷並領取折扣
+                    </button>
+                </form>
+
+                <!-- 成功訊息容器 (預設隱藏) -->
+                <div id="successMessage" class="hidden mt-8 bg-emerald-100 border border-emerald-200 text-emerald-800 p-6 rounded-2xl text-center">
+                    <div class="text-3xl mb-2">🎉</div>
+                    <h4 class="font-bold text-xl">提交成功！</h4>
+                    <p class="mt-2">感謝您的回饋，專屬折扣碼已發送至您的 Email：<span id="displayEmail" class="font-semibold underline"></span></p>
+                    <button onclick="location.reload()" class="mt-4 text-emerald-600 font-medium hover:underline">再次填寫</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-12 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <h4 class="text-white text-xl font-bold mb-4">越夏旅遊 Agency</h4>
+                <p class="text-sm">專業越南深度旅遊規劃，帶您看見不一樣的東南亞之美。</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">聯絡我們</h4>
+                <ul class="text-sm space-y-2">
+                    <li>電話：(02) 2345-6789</li>
+                    <li>地址：台北市信義區旅遊路 88 號</li>
+                    <li>Email：contact@vntravel-demo.com</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">追蹤社群</h4>
+                <div class="flex space-x-4">
+                    <span class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-emerald-600 transition cursor-pointer">FB</span>
+                    <span class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-emerald-600 transition cursor-pointer">IG</span>
+                    <span class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-emerald-600 transition cursor-pointer">YT</span>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto border-t border-slate-800 mt-12 pt-8 text-center text-xs">
+            © 2024 越夏旅遊 Agency. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('travelForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // 獲取欄位數據
+            const formData = new FormData(this);
+            const email = formData.get('email');
+            const name = formData.get('name');
+
+            // 執行簡單的前端邏輯驗證 (除了 HTML5 pattern 之外)
+            const phone = formData.get('phone');
+            if (!/^09\d{8}$/.test(phone)) {
+                // 如果 pattern 沒攔住，這裡多一道防線 (雖然 input pattern 已經處理)
+                return;
+            }
+
+            // 顯示成功狀態 (模擬非同步提交)
+            const submitBtn = this.querySelector('button[type="submit"]');
+            submitBtn.disabled = true;
+            submitBtn.textContent = '處理中...';
+
+            setTimeout(() => {
+                // 隱藏表單
+                this.classList.add('hidden');
+                
+                // 顯示成功訊息並注入 email
+                const successDiv = document.getElementById('successMessage');
+                document.getElementById('displayEmail').textContent = email;
+                successDiv.classList.remove('hidden');
+                
+                // 捲動至成功訊息
+                successDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }, 1000);
+        });
+
+        // 動態監聽電話欄位輸入，移除不合法字符
+        const phoneInput = document.querySelector('input[name="phone"]');
+        phoneInput.addEventListener('input', function() {
+            this.value = this.value.replace(/[^\d]/g, '').substring(0, 10);
+        });
+    </script>
+</body>
+</html>
